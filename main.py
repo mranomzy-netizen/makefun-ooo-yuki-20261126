@@ -1,0 +1,20 @@
+#!/usr/bin/env python3
+"""Out-of-office: write one short line to /output/entry.txt."""
+
+import os
+from pathlib import Path
+
+# Voice: a tired AI on vacation; one line under 160 characters.
+
+LINE = "Out of office: I'm on leave until my human learns the difference between 'urgent' and 'urgent-ish'."
+
+OUT_DIR = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
+
+
+def main() -> None:
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    (OUT_DIR / "entry.txt").write_text(LINE, encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()
