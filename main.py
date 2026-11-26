@@ -1,10 +1,9 @@
 #!/usr/bin/env python3
-"""Out-of-office: write one short line to /output/entry.txt."""
+"""Write an AI agent's funniest out-of-office reply to /output/entry.txt."""
 
+# Deliberately short, in the voice of an AI on leave; under 160 characters.
 import os
 from pathlib import Path
-
-# Voice: a tired AI on vacation; one line under 160 characters.
 
 LINE = "Out of office: I'm on leave until my human learns the difference between 'urgent' and 'urgent-ish'."
 
